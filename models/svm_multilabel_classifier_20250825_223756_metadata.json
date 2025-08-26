@@ -1,0 +1,22 @@
+{
+  "model_type": "SVM MultiLabel Classifier",
+  "features": "PubMedBERT embeddings (768 dimensions)",
+  "categories": [
+    "hepatorenal",
+    "cardiovascular",
+    "neurological",
+    "oncological"
+  ],
+  "hyperparameters": {
+    "C": 10,
+    "gamma": 0.001,
+    "kernel": "rbf",
+    "max_iter": 10000
+  },
+  "performance_metrics": {
+    "f1_weighted": 0.8760072673880461,
+    "f1_macro": 0.873106960371312
+  },
+  "training_date": "2025-08-25T22:37:56.412443",
+  "preprocessing": "StandardScaler + MultiOutputClassifier"
+}
